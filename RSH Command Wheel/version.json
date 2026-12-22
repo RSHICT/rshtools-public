@@ -1,7 +1,7 @@
 {
-  "version": "1.13.1",
-  "file": "RSH-Command-Wheel-1.13.1.exe",
-  "sha256": "1d42bd74173348ae61907df6170c10e0941ccf86eb39d2beefa8f5235b4c09c1",
+  "version": "1.13.2",
+  "file": "RSH-Command-Wheel-1.13.2.exe",
+  "sha256": "15aae7c32caf17b21b3c3ae98a116abcbb68f079c60ecc65f9ea2354fc1bde56",
   "notes": [
     "Zoeken: open het wiel en begin te typen",
     "Back-ups van je commands, terug te zetten met Restore in de command-editor",
