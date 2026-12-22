@@ -3,3 +3,7 @@
 Een selectiewiel voor veelgebruikte commands in Windows.
 
 Download de EXE uit deze map, start hem en kies Installeren. Daarna meldt het programma nieuwe versies zelf. Vereist Windows 10/11 met de .NET 8 Desktop Runtime.
+
+## Licentie
+
+© 2026 RSH. Gratis voor persoonlijk en zakelijk gebruik. Aanpassen en gratis delen mag, verkopen niet. De volledige voorwaarden staan in [LICENSE.txt](LICENSE.txt).

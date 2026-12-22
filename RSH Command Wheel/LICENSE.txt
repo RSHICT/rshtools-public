@@ -1,0 +1,51 @@
+Licentie RSH Command Wheel
+
+Copyright (c) 2026 RSH. Alle rechten die hieronder niet worden gegeven, blijven
+voorbehouden.
+
+1. Gebruik
+Je mag deze software gratis gebruiken, zowel persoonlijk als zakelijk. Dat geldt
+ook voor betaald werk dat je met de software uitvoert, zoals IT-beheer voor
+klanten.
+
+2. Delen
+Je mag de software gratis delen met anderen, als je deze licentie meelevert.
+
+3. Aanpassen
+Je mag de software aanpassen en daarvoor ook decompileren of op een andere manier
+onderzoeken hoe zij werkt. Een aangepaste versie mag je gratis delen, als:
+a) duidelijk is dat het een aangepaste versie is en dat die niet van RSH komt;
+b) voor de aangepaste versie ook deze licentie geldt en je die meelevert.
+RSH hoeft de broncode niet beschikbaar te stellen.
+
+4. Niet verkopen
+Je mag de software, origineel of aangepast, geheel of gedeeltelijk, niet verkopen,
+verhuren of op een andere manier tegen betaling aanbieden. Dat geldt ook als de
+software onderdeel is van een ander product of een betaalde dienst waarbij je voor
+de software zelf geld vraagt.
+
+5. Naamsvermelding
+Je mag de vermelding van RSH, de maker en deze licentie niet verwijderen. Deze
+licentie geeft geen recht om de naam of het logo van RSH te gebruiken alsof RSH
+jouw versie heeft gemaakt of goedgekeurd.
+
+6. Geen garantie
+De software wordt geleverd zoals zij is, zonder garantie en zonder recht op
+ondersteuning of updates. Je bent zelf verantwoordelijk voor de commands die je
+met de software uitvoert.
+
+7. Aansprakelijkheid
+Voor zover de wet dat toestaat, is RSH niet aansprakelijk voor schade door het
+gebruik van de software. Deze beperking geldt niet bij opzet of bewuste
+roekeloosheid van RSH.
+
+8. Einde van de licentie
+Houd je je niet aan deze voorwaarden, dan vervalt je recht om de software te
+gebruiken, aan te passen en te delen.
+
+9. Onderdelen van derden
+Onderdelen van derden, zoals .NET van Microsoft, vallen onder hun eigen licentie.
+
+10. Toepasselijk recht
+Op deze licentie is Nederlands recht van toepassing. Dwingende rechten die je als
+consument hebt, blijven gelden.
