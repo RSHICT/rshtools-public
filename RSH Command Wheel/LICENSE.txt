@@ -1,7 +1,8 @@
 Licentie RSH Command Wheel
 
-Copyright (c) 2026 RSH. Alle rechten die hieronder niet worden gegeven, blijven
-voorbehouden.
+Copyright (c) 2026 R.S.H. ICT Management B.V. (hierna: RSH). Alle rechten die
+hieronder niet worden gegeven, blijven voorbehouden. Door de software te
+installeren of te gebruiken ga je akkoord met deze voorwaarden.
 
 1. Gebruik
 Je mag deze software gratis gebruiken, zowel persoonlijk als zakelijk. Dat geldt

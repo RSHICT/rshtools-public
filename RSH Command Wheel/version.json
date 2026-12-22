@@ -1,9 +1,9 @@
 {
-  "version": "1.12.0",
-  "file": "RSH-Command-Wheel-1.12.0.exe",
-  "sha256": "7a9cd7c895646f2576b346ad289ec8c8b813183d7fd2deb3b89ee0d5db7515a7",
+  "version": "1.12.1",
+  "file": "RSH-Command-Wheel-1.12.1.exe",
+  "sha256": "b566543e3e342e6af4474ce21ada6e14ea5ec310c165de27649cd5c915b8bc29",
   "notes": [
     "Licentie toegevoegd: gratis voor persoonlijk en zakelijk gebruik, verkopen is niet toegestaan",
-    "De licentie lees je via Instellingen, tabblad Algemeen"
+    "Je gaat één keer akkoord met de voorwaarden; daarna alleen opnieuw als ze wijzigen"
   ]
 }

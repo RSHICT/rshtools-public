@@ -6,4 +6,4 @@ Download de EXE uit deze map, start hem en kies Installeren. Daarna meldt het pr
 
 ## Licentie
 
-© 2026 RSH. Gratis voor persoonlijk en zakelijk gebruik. Aanpassen en gratis delen mag, verkopen niet. De volledige voorwaarden staan in [LICENSE.txt](LICENSE.txt).
+© 2026 R.S.H. ICT Management B.V. Gratis voor persoonlijk en zakelijk gebruik. Aanpassen en gratis delen mag, verkopen niet. De volledige voorwaarden staan in [LICENSE.txt](LICENSE.txt).
