@@ -1,9 +1,10 @@
 {
-  "version": "1.9.3",
-  "file": "RSH-Command-Wheel-1.9.3.exe",
-  "sha256": "5d96dfdbba55766da7f44b6303e2b139a90634211faafde33cfa1562130f3b73",
+  "version": "1.10.0",
+  "file": "RSH-Command-Wheel-1.10.0.exe",
+  "sha256": "edf2869b42cfbff94e1e75d5e688ee5c200cde1bd586837549a73f0e7593c157",
   "notes": [
-    "Testversie om de automatische update te controleren",
-    "Verder geen wijzigingen"
+    "Rechtsklik op een command opent een nieuw PowerShell-venster met het command erin",
+    "Instelbaar: aan of uit, als administrator of niet, en klaarzetten of direct uitvoeren",
+    "Per command te kiezen: als administrator of niet"
   ]
 }
