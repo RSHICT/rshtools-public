@@ -1,10 +1,11 @@
 {
-  "version": "1.12.2",
-  "file": "RSH-Command-Wheel-1.12.2.exe",
-  "sha256": "f2b264414540d02f0cfd254c8beea847fbacfb9a4dc63519eeb3fe0984198fac",
+  "version": "1.13.0",
+  "file": "RSH-Command-Wheel-1.13.0.exe",
+  "sha256": "b016629afb9c36e66a8fa803c712494ed375fc5b4a14bf7ba177f6af100de23d",
   "notes": [
-    "Licentie toegevoegd: gratis voor persoonlijk en zakelijk gebruik, verkopen is niet toegestaan",
-    "Je gaat één keer akkoord met de voorwaarden; daarna alleen opnieuw als ze wijzigen",
-    "Meldingen hebben nu dezelfde stijl als de rest van het programma"
+    "Zoeken: open het wiel en begin te typen",
+    "Back-ups van je commands, terug te zetten in de command-editor",
+    "Per command: eerst om bevestiging vragen, en kiezen waar het geplakt wordt",
+    "Command-editor overzichtelijker, met tabbladen"
   ]
 }
