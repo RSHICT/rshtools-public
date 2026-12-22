@@ -1,7 +1,7 @@
 {
-  "version": "1.10.0",
-  "file": "RSH-Command-Wheel-1.10.0.exe",
-  "sha256": "edf2869b42cfbff94e1e75d5e688ee5c200cde1bd586837549a73f0e7593c157",
+  "version": "1.10.1",
+  "file": "RSH-Command-Wheel-1.10.1.exe",
+  "sha256": "0077b552a059157a7811cca85fcdb5a94aa9b9dc004a117a4f247aeb73019d1f",
   "notes": [
     "Rechtsklik op een command opent een nieuw PowerShell-venster met het command erin",
     "Instelbaar: aan of uit, als administrator of niet, en klaarzetten of direct uitvoeren",
