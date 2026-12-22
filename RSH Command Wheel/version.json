@@ -1,8 +1,10 @@
 {
-  "version": "1.10.2",
-  "file": "RSH-Command-Wheel-1.10.2.exe",
-  "sha256": "e7504182102f239194401d94cffa22db1a0120c96e3da674330f977786905057",
+  "version": "1.11.0",
+  "file": "RSH-Command-Wheel-1.11.0.exe",
+  "sha256": "0402889f75bb5c33e7a3e8b0b12c2f40d42bd1d2514eeee13d23e885f57a2abd",
   "notes": [
-    "Stijl Neon: tekst en iconen zijn nu wit, de gekozen kleur zit alleen in de randen en de gloed"
+    "Het open wiel is te verslepen aan de middelste cirkel, ook naar een ander scherm",
+    "Kies waar het wiel opent: bij de muis, op je primaire scherm of op een ander scherm",
+    "De instellingen zijn opgedeeld in tabbladen"
   ]
 }
