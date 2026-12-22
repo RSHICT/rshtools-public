@@ -1,10 +1,11 @@
 {
-  "version": "1.11.0",
-  "file": "RSH-Command-Wheel-1.11.0.exe",
-  "sha256": "0402889f75bb5c33e7a3e8b0b12c2f40d42bd1d2514eeee13d23e885f57a2abd",
+  "version": "1.11.1",
+  "file": "RSH-Command-Wheel-1.11.1.exe",
+  "sha256": "6a0d57d07e73b1449e16b1db226b9adb3e7a00934b7c7c14da16e4fcf2ffbbc2",
   "notes": [
     "Het open wiel is te verslepen aan de middelste cirkel, ook naar een ander scherm",
     "Kies waar het wiel opent: bij de muis, op je primaire scherm of op een ander scherm",
-    "De instellingen zijn opgedeeld in tabbladen"
+    "De instellingen zijn opgedeeld in tabbladen",
+    "Klik in het voorbeeld van de instellingen op een knop om hem te bewerken"
   ]
 }
