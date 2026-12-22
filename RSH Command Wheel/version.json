@@ -1,8 +1,9 @@
 {
-  "version": "1.9.1",
-  "file": "RSH-Command-Wheel-1.9.1.exe",
-  "sha256": "e2e531580357706e5adb0a96a20cc7c5539a807645cd50def746e4810a6caefb",
+  "version": "1.9.2",
+  "file": "RSH-Command-Wheel-1.9.2.exe",
+  "sha256": "6013f6c1fb2c67f74c06e0efe811f2b969c3749e264ba18839362e66d52e11eb",
   "notes": [
+    "Installeren werkt nu ook met het bestand uit de downloadmap",
     "Automatische updates via GitHub",
     "Zelf controleren op updates bij Instellingen › Algemeen"
   ]
