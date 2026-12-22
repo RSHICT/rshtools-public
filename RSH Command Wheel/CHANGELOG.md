@@ -4,6 +4,18 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.14.1 (22-12-2026)
+
+**Gewijzigd**
+
+- Nieuwe installaties volgen het lichte of donkere thema van Windows. Bestaande instellingen blijven zoals ze zijn.
+- **Commands herladen** is uit het menu van het systeemvak-icoon gehaald. Wijzigingen in de commands worden al vanzelf geladen.
+
+**Opgelost**
+
+- Vensters konden met de titelbalk buiten beeld openen als het scherm te klein was. Alle vensters openen nu volledig in beeld en worden zo nodig kleiner.
+- **Verplaatsen** via de taakbalk zet een venster waarvan de titelbalk niet zichtbaar is eerst terug op het scherm.
+
 ## 1.14 (22-12-2026)
 
 **Nieuw**

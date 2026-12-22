@@ -1,10 +1,10 @@
 {
-  "version": "1.14.0",
-  "file": "RSH-Command-Wheel-1.14.0.exe",
-  "sha256": "ecc444738d5161cea6e793df1f11f20bfa6c5ee34dbb9701f4cfa972f49f1e4f",
+  "version": "1.14.1",
+  "file": "RSH-Command-Wheel-1.14.1.exe",
+  "sha256": "3321cc423b23b7484a8a47c0b3689569d17ca3692f119d6eb773399520f9a057",
   "notes": [
-    "What's new: bekijk in de instellingen wat er per versie is veranderd",
-    "Settings Folder: open de map met je instellingen vanuit de instellingen",
-    "About in het systeemvakmenu: versie, licentie en controleren op updates"
+    "Opgelost: vensters openden op kleinere schermen soms met de titelbalk buiten beeld",
+    "Nieuwe installaties volgen het lichte of donkere thema van Windows",
+    "Korter menu bij het systeemvak-icoon"
   ]
 }
