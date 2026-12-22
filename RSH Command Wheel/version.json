@@ -1,11 +1,10 @@
 {
-  "version": "1.13.2",
-  "file": "RSH-Command-Wheel-1.13.2.exe",
-  "sha256": "15aae7c32caf17b21b3c3ae98a116abcbb68f079c60ecc65f9ea2354fc1bde56",
+  "version": "1.14.0",
+  "file": "RSH-Command-Wheel-1.14.0.exe",
+  "sha256": "ecc444738d5161cea6e793df1f11f20bfa6c5ee34dbb9701f4cfa972f49f1e4f",
   "notes": [
-    "Zoeken: open het wiel en begin te typen",
-    "Back-ups van je commands, terug te zetten met Restore in de command-editor",
-    "Per command: Riskant Command (vraagt eerst om bevestiging) en kiezen waar het geplakt wordt",
-    "Command-editor groter en overzichtelijker, met tabbladen"
+    "What's new: bekijk in de instellingen wat er per versie is veranderd",
+    "Settings Folder: open de map met je instellingen vanuit de instellingen",
+    "About in het systeemvakmenu: versie, licentie en controleren op updates"
   ]
 }

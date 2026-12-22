@@ -4,6 +4,18 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.14 (22-12-2026)
+
+**Nieuw**
+
+- **What's new?:** een knop in de instellingen die laat zien wat er per versie is veranderd.
+- **Settings Folder:** een knop in de instellingen die de map met je instellingen, commands en back-ups opent.
+- **About:** een klein scherm met de geïnstalleerde versie, de licentievoorwaarden en een knop om op updates te controleren. Te openen via het menu van het systeemvak-icoon.
+
+**Gewijzigd**
+
+- Het menu van het systeemvak-icoon is korter. De map met instellingen en de licentievoorwaarden zijn verplaatst, en commands.json openen is vervallen.
+
 ## 1.13.2 (22-12-2026)
 
 **Nieuw**
