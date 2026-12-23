@@ -1,11 +1,13 @@
 {
-  "version": "1.15.0",
-  "file": "RSH-Command-Wheel-1.15.0.exe",
-  "sha256": "1b8198da2696130404d60a3cc162466ed1cd9239f851a4788ea00bce79144d72",
+  "version": "1.16.0",
+  "file": "RSH-Command-Wheel-1.16.0.exe",
+  "sha256": "b2e0eebe1dde33292b5f46e0cb2f89ff008ead6eff4b2442b349474843bc8b7b",
   "notes": [
-    "Handleiding: korte uitleg van het programma, te openen vanuit de instellingen",
-    "Standaardwaarden en Standaardset hebben een duidelijkere knop",
-    "Versienummer en rechten staan nu onder Standaardwaarden",
-    "Instellingen tonen in groen dat het programma geïnstalleerd is"
+    "Invulvelden: zet {vraag:Computernaam} in een command en je krijgt eerst de vraag wat er moet staan",
+    "Laatst gebruikte command op plek 1 in het wiel (Instellingen > Wiel, staat standaard uit)",
+    "Ongedaan maken in het bewerkscherm, ook met Ctrl+Z",
+    "Acht nieuwe stijlen, waaronder Poolnacht, Papier, Glas en Hoog contrast",
+    "Bij Neon is te zien dat er tien kleuren zijn",
+    "Lettertypes met alleen icoontjes of blokjes staan niet meer in de lijst"
   ]
 }

@@ -4,6 +4,20 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.16 (23-12-2026)
+
+**Nieuw**
+
+- **Invulvelden:** zet {vraag:Computernaam} in een command en het programma vraagt eerst om die waarde. Meerdere velden kan ook, en met {vraag:Poort=443} staat er al iets ingevuld. Automatisch Enter blijft gewoon werken.
+- **Laatst gebruikt:** zet je laatst gebruikte command op plek 1 in het wiel. Staat standaard uit; aan te zetten bij Instellingen › Wiel. De andere knoppen schuiven op, er valt nooit een knop weg.
+- **Ongedaan maken** in het bewerkscherm, met een knop of Ctrl+Z. Werkt ook na verwijderen, verplaatsen, importeren en Restore. Opnieuw uitvoeren kan met Ctrl+Y.
+- **Acht nieuwe stijlen** voor het wiel: Poolnacht, Middernacht, Zonsondergang, Bos, Blauwdruk, Papier, Glas en Hoog contrast.
+
+**Gewijzigd**
+
+- In de lijst met stijlen zie je bij **Neon** dat er tien kleuren zijn.
+- Lettertypes die alleen icoontjes of lege blokjes tonen, staan niet meer in de lijst.
+
 ## 1.15 (23-12-2026)
 
 **Nieuw**

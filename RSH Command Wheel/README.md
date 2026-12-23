@@ -3,7 +3,7 @@
 Een selectiewiel voor veelgebruikte commands in Windows.
 
 <!-- download: deze regel wordt bijgewerkt door publish-update.ps1 -->
-## [⬇ Download RSH Command Wheel 1.15](https://github.com/RSHICT/rshtools-public/raw/main/RSH%20Command%20Wheel/RSH-Command-Wheel-1.15.0.exe)
+## [⬇ Download RSH Command Wheel 1.16](https://github.com/RSHICT/rshtools-public/raw/main/RSH%20Command%20Wheel/RSH-Command-Wheel-1.16.0.exe)
 
 Start het gedownloade bestand en kies Installeren. Daarna meldt het programma nieuwe versies zelf. Vereist Windows 10/11 met de .NET 8 Desktop Runtime.
 
