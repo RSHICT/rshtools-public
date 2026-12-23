@@ -4,6 +4,14 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.16.1 (23-12-2026)
+
+**Gewijzigd**
+
+- De knop met het **laatst gebruikte** command valt meer op: een gekleurde rand en een label met een klokje, in de kleur van de gekozen stijl.
+- Bij een **Riskant Command** staat het command dat wordt uitgevoerd in een rood kader.
+- De knop **Standaardset** in het bewerkscherm heet nu **Resetten naar standaard**.
+
 ## 1.16 (23-12-2026)
 
 **Nieuw**
