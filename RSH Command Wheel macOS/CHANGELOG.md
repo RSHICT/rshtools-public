@@ -4,6 +4,13 @@ Alle wijzigingen in RSH Command Wheel voor macOS, met de nieuwste versie bovenaa
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.14.2 (23-12-2026)
+
+**Gewijzigd**
+
+- Iedereen wordt één keer opnieuw om akkoord met de licentie gevraagd. De voorwaarden zelf zijn niet gewijzigd.
+- De licentievraag blijft boven andere vensters staan, zodat je hem niet over het hoofd ziet.
+
 ## 1.14.1 (22-12-2026)
 
 De Mac-versie heeft nu dezelfde functies en hetzelfde versienummer als de Windows-versie.

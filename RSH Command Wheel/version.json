@@ -1,8 +1,9 @@
 {
   "version": "1.14.2",
   "file": "RSH-Command-Wheel-1.14.2.exe",
-  "sha256": "622cc6b6d89f5ed4c03d84dcad5a56d8aae8ef896a3522528c1fba25a17b0e24",
+  "sha256": "ac374be8a9efbeb703a5fc3e82aa16b8572a3bdd6501c7f316dd143ebb1c8c23",
   "notes": [
+    "Iedereen wordt één keer opnieuw om akkoord met de licentie gevraagd; de voorwaarden zijn niet gewijzigd",
     "Opgelost: na het weigeren van de licentie kon een oudere versie toch zonder akkoord gebruikt worden"
   ]
 }

@@ -1,15 +1,9 @@
 {
-  "version": "1.14.1",
-  "file": "RSH-Command-Wheel-macOS-1.14.1.zip",
-  "sha256": "e594e11ba7a9bb498f0a9bd01b3ed602d3417f2b58ee130bc782ec870c2e3155",
+  "version": "1.14.2",
+  "file": "RSH-Command-Wheel-macOS-1.14.2.zip",
+  "sha256": "246b6d0fd4614f84d7cb542f7e1c1e278aa96896e97db9d1cb8d1b35bb969f7d",
   "notes": [
-    "Zoeken in het wiel: open het wiel en begin te typen",
-    "Rechtsklik opent een command in een nieuw Terminal-venster",
-    "Wiel verslepen en kiezen op welk scherm het opent",
-    "Back-ups van je commands, terug te zetten met Restore",
-    "Riskant Command: vraagt eerst om bevestiging",
-    "Instellingen en Commands bewerken met tabbladen",
-    "Opgelost: Commands bewerken liep vast bij het kiezen van een knop",
-    "Bij de eerste start wordt om akkoord met de licentie gevraagd"
+    "Iedereen wordt één keer opnieuw om akkoord met de licentie gevraagd; de voorwaarden zijn niet gewijzigd",
+    "De licentievraag blijft boven andere vensters staan"
   ]
 }
