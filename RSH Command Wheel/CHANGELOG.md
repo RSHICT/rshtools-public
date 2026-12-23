@@ -4,6 +4,19 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.17 (23-12-2026)
+
+**Nieuw**
+
+- **Website openen:** een knop kan een website openen, in je standaardbrowser of in een browser die je kiest uit de geïnstalleerde browsers. Een privévenster kan ook.
+- **Programma starten:** kies een programma uit een doorzoekbare lijst met alles uit het startmenu, of blader zelf naar een bestand. Met parameters en, als je wilt, als administrator. Met rechtsklik in het wiel start een programma één keer als administrator.
+- **Invulvelden** werken ook in het adres van een website en in de parameters van een programma. Met /v:{vraag:Server} vraagt Extern bureaublad bijvoorbeeld eerst om de server.
+- Een programma krijgt vanzelf zijn eigen icoon in het wiel.
+
+**Gewijzigd**
+
+- Bij het importeren van een set zie je vooraf welke programma's de knoppen kunnen starten.
+
 ## 1.16.1 (23-12-2026)
 
 **Gewijzigd**

@@ -1,15 +1,11 @@
 {
-  "version": "1.16.1",
-  "file": "RSH-Command-Wheel-1.16.1.exe",
-  "sha256": "062268d628fe1eaf311bfffe7c56e286263c0dbcce0631a76c4cd7e362f1c9d0",
+  "version": "1.17.0",
+  "file": "RSH-Command-Wheel-1.17.0.exe",
+  "sha256": "d0a8941af570e5ca84281938ad59e491fe3c2beb2bd86bd0499c408d48f05d1f",
   "notes": [
-    "Invulvelden: zet {vraag:Computernaam} in een command en je krijgt eerst de vraag wat er moet staan",
-    "Laatst gebruikte command opvallend op plek 1 in het wiel (Instellingen > Wiel, staat standaard uit)",
-    "Ongedaan maken in het bewerkscherm, ook met Ctrl+Z",
-    "Acht nieuwe stijlen, waaronder Poolnacht, Papier, Glas en Hoog contrast",
-    "Bij een Riskant Command staat het command in een rood kader",
-    "De knop Standaardset heet nu Resetten naar standaard",
-    "Bij Neon is te zien dat er tien kleuren zijn",
-    "Lettertypes met alleen icoontjes of blokjes staan niet meer in de lijst"
+    "Nieuwe knop Website: opent een website in de browser die je kiest, eventueel in een privévenster",
+    "Nieuwe knop Programma: start een geïnstalleerd programma, met parameters en eventueel als administrator",
+    "Invulvelden werken ook in het adres en in de parameters",
+    "Bij importeren zie je welke programma's een set kan starten"
   ]
 }
