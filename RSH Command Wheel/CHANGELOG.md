@@ -4,6 +4,12 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.14.2 (23-12-2026)
+
+**Opgelost**
+
+- Wie bij het bijwerken vanaf een oudere versie de licentie weigerde, kon het programma daarna toch zonder akkoord gebruiken. De vraag komt nu bij elke start terug, totdat je akkoord gaat.
+
 ## 1.14.1 (22-12-2026)
 
 **Gewijzigd**

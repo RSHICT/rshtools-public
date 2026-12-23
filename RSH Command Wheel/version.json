@@ -1,10 +1,8 @@
 {
-  "version": "1.14.1",
-  "file": "RSH-Command-Wheel-1.14.1.exe",
-  "sha256": "3321cc423b23b7484a8a47c0b3689569d17ca3692f119d6eb773399520f9a057",
+  "version": "1.14.2",
+  "file": "RSH-Command-Wheel-1.14.2.exe",
+  "sha256": "622cc6b6d89f5ed4c03d84dcad5a56d8aae8ef896a3522528c1fba25a17b0e24",
   "notes": [
-    "Opgelost: vensters openden op kleinere schermen soms met de titelbalk buiten beeld",
-    "Nieuwe installaties volgen het lichte of donkere thema van Windows",
-    "Korter menu bij het systeemvak-icoon"
+    "Opgelost: na het weigeren van de licentie kon een oudere versie toch zonder akkoord gebruikt worden"
   ]
 }
