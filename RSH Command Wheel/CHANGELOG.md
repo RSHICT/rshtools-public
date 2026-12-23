@@ -4,6 +4,18 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.15 (23-12-2026)
+
+**Nieuw**
+
+- **Handleiding:** een knop in de instellingen opent een korte uitleg van het programma en de functies. Blader met de pijlen of met de pijltjestoetsen.
+
+**Gewijzigd**
+
+- De knoppen **Standaardwaarden** en **Standaardset** hebben dezelfde stijl als Settings Folder.
+- Versienummer en rechten staan in de instellingen nu onder Standaardwaarden.
+- Is het programma geïnstalleerd, dan staat dat in groen bij Instellingen › Algemeen.
+
 ## 1.14.2 (23-12-2026)
 
 **Gewijzigd**

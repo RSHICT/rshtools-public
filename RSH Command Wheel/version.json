@@ -1,9 +1,11 @@
 {
-  "version": "1.14.2",
-  "file": "RSH-Command-Wheel-1.14.2.exe",
-  "sha256": "ac374be8a9efbeb703a5fc3e82aa16b8572a3bdd6501c7f316dd143ebb1c8c23",
+  "version": "1.15.0",
+  "file": "RSH-Command-Wheel-1.15.0.exe",
+  "sha256": "1b8198da2696130404d60a3cc162466ed1cd9239f851a4788ea00bce79144d72",
   "notes": [
-    "Iedereen wordt één keer opnieuw om akkoord met de licentie gevraagd; de voorwaarden zijn niet gewijzigd",
-    "Opgelost: na het weigeren van de licentie kon een oudere versie toch zonder akkoord gebruikt worden"
+    "Handleiding: korte uitleg van het programma, te openen vanuit de instellingen",
+    "Standaardwaarden en Standaardset hebben een duidelijkere knop",
+    "Versienummer en rechten staan nu onder Standaardwaarden",
+    "Instellingen tonen in groen dat het programma geïnstalleerd is"
   ]
 }

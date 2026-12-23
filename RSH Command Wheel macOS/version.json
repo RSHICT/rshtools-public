@@ -1,9 +1,10 @@
 {
-  "version": "1.14.2",
-  "file": "RSH-Command-Wheel-macOS-1.14.2.zip",
-  "sha256": "246b6d0fd4614f84d7cb542f7e1c1e278aa96896e97db9d1cb8d1b35bb969f7d",
+  "version": "1.15.0",
+  "file": "RSH-Command-Wheel-macOS-1.15.0.zip",
+  "sha256": "1676c1a225c601a4746924587fff4d81ac560b986e1f35d1e0cacd6605c2f107",
   "notes": [
-    "Iedereen wordt één keer opnieuw om akkoord met de licentie gevraagd; de voorwaarden zijn niet gewijzigd",
-    "De licentievraag blijft boven andere vensters staan"
+    "Handleiding: korte uitleg van het programma, te openen vanuit de instellingen",
+    "Standaardwaarden en Standaardset hebben een duidelijkere knop",
+    "Versienummer staat nu onder Standaardwaarden"
   ]
 }
