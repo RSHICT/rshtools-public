@@ -1,10 +1,15 @@
 {
-  "version": "1.15.0",
-  "file": "RSH-Command-Wheel-macOS-1.15.0.zip",
-  "sha256": "1676c1a225c601a4746924587fff4d81ac560b986e1f35d1e0cacd6605c2f107",
+  "version": "1.16.1",
+  "file": "RSH-Command-Wheel-macOS-1.16.1.zip",
+  "sha256": "63ecefea57ceb88c1de1f6cf208e16e0fff7d45a0279174839c5526f15dfe472",
   "notes": [
-    "Handleiding: korte uitleg van het programma, te openen vanuit de instellingen",
-    "Standaardwaarden en Standaardset hebben een duidelijkere knop",
-    "Versienummer staat nu onder Standaardwaarden"
+    "Invulvelden: zet {vraag:Computernaam} in een command en je krijgt eerst de vraag wat er moet staan",
+    "Laatst gebruikte command opvallend op plek 1 in het wiel (Instellingen > Wiel, staat standaard uit)",
+    "Ongedaan maken in het bewerkscherm, ook met Cmd+Z",
+    "Acht nieuwe stijlen, waaronder Poolnacht, Papier, Glas en Hoog contrast",
+    "Bij een Riskant Command staat het command in een rood kader",
+    "De knop Standaardset heet nu Resetten naar standaard",
+    "Bij Neon is te zien dat er tien kleuren zijn",
+    "Lettertypes met alleen icoontjes of blokjes staan niet meer in de lijst"
   ]
 }

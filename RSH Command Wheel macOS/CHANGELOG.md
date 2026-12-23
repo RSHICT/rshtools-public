@@ -4,6 +4,22 @@ Alle wijzigingen in RSH Command Wheel voor macOS, met de nieuwste versie bovenaa
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.16.1 (23-12-2026)
+
+**Nieuw**
+
+- **Invulvelden:** zet {vraag:Computernaam} in een command en het programma vraagt eerst om die waarde. Meerdere velden kan ook, en met {vraag:Poort=443} staat er al iets ingevuld. Automatisch Enter blijft gewoon werken.
+- **Laatst gebruikt:** zet je laatst gebruikte command op plek 1 in het wiel, met een gekleurde rand en een label. Staat standaard uit; aan te zetten bij Instellingen › Wiel. De andere knoppen schuiven op, er valt nooit een knop weg.
+- **Ongedaan maken** in het bewerkscherm, met een knop of ⌘Z. Werkt ook na verwijderen, verplaatsen, importeren en Restore. Opnieuw uitvoeren kan met ⇧⌘Z.
+- **Acht nieuwe stijlen** voor het wiel: Poolnacht, Middernacht, Zonsondergang, Bos, Blauwdruk, Papier, Glas en Hoog contrast.
+
+**Gewijzigd**
+
+- Bij een **Riskant Command** staat het command dat wordt uitgevoerd in een rood kader.
+- De knop **Standaardset** in het bewerkscherm heet nu **Resetten naar standaard**.
+- Bij de stijl **Neon** zie je dat er tien kleuren zijn.
+- Lettertypes die alleen icoontjes of lege blokjes tonen, staan niet meer in de lijst.
+
 ## 1.15.0 (23-12-2026)
 
 **Nieuw**
