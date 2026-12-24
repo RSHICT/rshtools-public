@@ -4,6 +4,18 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.18.1 (24-12-2026)
+
+**Nieuw**
+
+- **Terug:** heb je op een lege plek een soort knop gekozen en wil je toch iets anders, dan ga je met Terug weer naar de keuze. Heb je al iets ingevuld, dan vraagt de app eerst of dat weg mag.
+
+**Gewijzigd**
+
+- Iets toevoegen doe je in het bewerkscherm op één plek: **klik op een lege plek** en kies in het midden command, map, klembord, website of programma. De knoppen boven de indeling zijn weg.
+- Klik je in het **voorbeeld** op een lege plek, dan krijg je dezelfde keuze. Er wordt niet meer meteen een command aangemaakt.
+- De app zoekt na het opstarten **elke 24 uur** naar updates, in plaats van elke 4 uur.
+
 ## 1.18 (24-12-2026)
 
 **Nieuw**
