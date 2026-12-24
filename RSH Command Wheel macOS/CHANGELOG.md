@@ -4,6 +4,20 @@ Alle wijzigingen in RSH Command Wheel voor macOS, met de nieuwste versie bovenaa
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.17.1 (24-12-2026)
+
+**Nieuw**
+
+- **Website openen:** een knop kan een website openen, in je standaardbrowser of in een browser die je kiest uit de geïnstalleerde browsers. Een privévenster kan ook, behalve bij Safari.
+- **Programma starten:** kies een programma uit een doorzoekbare lijst, of blader zelf naar een app. Je kunt een bestand, een adres of opties meegeven. Een programma krijgt vanzelf zijn eigen icoon in het wiel.
+- **Invulvelden** werken ook in het adres van een website en in de parameters van een programma. Met vnc://{vraag:Server} vraagt Schermdeling bijvoorbeeld eerst om de server.
+
+**Gewijzigd**
+
+- Klik je in het bewerkscherm op een lege plek, dan kies je met **grote knoppen** met uitleg wat je daar wilt neerzetten.
+- Het **versienummer** staat in de titelbalk van Instellingen en van het bewerkscherm.
+- Bij het importeren van een set zie je vooraf welke programma's de knoppen kunnen starten.
+
 ## 1.16.1 (23-12-2026)
 
 **Nieuw**

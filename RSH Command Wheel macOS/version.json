@@ -1,15 +1,13 @@
 {
-  "version": "1.16.1",
-  "file": "RSH-Command-Wheel-macOS-1.16.1.zip",
-  "sha256": "63ecefea57ceb88c1de1f6cf208e16e0fff7d45a0279174839c5526f15dfe472",
+  "version": "1.17.1",
+  "file": "RSH-Command-Wheel-macOS-1.17.1.zip",
+  "sha256": "0631541ff78b845af4fdfb21b999b2975823115a977ae6eae499947554affab4",
   "notes": [
-    "Invulvelden: zet {vraag:Computernaam} in een command en je krijgt eerst de vraag wat er moet staan",
-    "Laatst gebruikte command opvallend op plek 1 in het wiel (Instellingen > Wiel, staat standaard uit)",
-    "Ongedaan maken in het bewerkscherm, ook met Cmd+Z",
-    "Acht nieuwe stijlen, waaronder Poolnacht, Papier, Glas en Hoog contrast",
-    "Bij een Riskant Command staat het command in een rood kader",
-    "De knop Standaardset heet nu Resetten naar standaard",
-    "Bij Neon is te zien dat er tien kleuren zijn",
-    "Lettertypes met alleen icoontjes of blokjes staan niet meer in de lijst"
+    "Een knop kan een website openen, in een browser naar keuze en eventueel in een privévenster.",
+    "Een knop kan een programma starten, met een bestand, adres of opties erbij.",
+    "Invulvelden werken ook in het adres en in de parameters.",
+    "Een lege plek vul je met grote knoppen met uitleg.",
+    "Het versienummer staat in de titelbalk van Instellingen en het bewerkscherm.",
+    "Bij importeren zie je welke programma's een set kan starten."
   ]
 }

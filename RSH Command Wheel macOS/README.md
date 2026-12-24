@@ -3,7 +3,7 @@
 Een selectiewiel voor veelgebruikte commands op de Mac.
 
 <!-- download: deze regel wordt bijgewerkt door publish-update.sh -->
-## [⬇ Download RSH Command Wheel voor macOS 1.16.1](https://github.com/RSHICT/rshtools-public/raw/main/RSH%20Command%20Wheel%20macOS/RSH-Command-Wheel-macOS-1.16.1.zip)
+## [⬇ Download RSH Command Wheel voor macOS 1.17.1](https://github.com/RSHICT/rshtools-public/raw/main/RSH%20Command%20Wheel%20macOS/RSH-Command-Wheel-macOS-1.17.1.zip)
 
 1. Pak het bestand uit en zet **RSH Command Wheel** in de map Programma's.
 2. Open de app. Meldt macOS dat de ontwikkelaar onbekend is? Klik met rechts op de app en kies **Open**. Vanaf macOS 15 kies je **Open toch** bij Systeeminstellingen › Privacy en beveiliging.
