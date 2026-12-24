@@ -4,6 +4,13 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.18 (24-12-2026)
+
+**Nieuw**
+
+- **Taal kiezen:** de app is er nu in het Nederlands, het Engels en het Urkers. Je kiest de taal bij Instellingen, op het tabblad Algemeen. Had je de app al, dan blijft hij Nederlands tot je iets anders kiest. Een nieuwe installatie volgt de taal van Windows; is die niet Engels, dan is de app Nederlands.
+- Het **Urkers** is een eerste versie en wordt nog nagekeken. Weet je het beter, geef het door.
+
 ## 1.17.1 (24-12-2026)
 
 **Gewijzigd**

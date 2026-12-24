@@ -1,11 +1,9 @@
 {
-  "version": "1.17.1",
-  "file": "RSH-Command-Wheel-1.17.1.exe",
-  "sha256": "b81d2496b113c15d90bc5d4876b7e37a5d05a60a8867941f69a19bf1e531c4ef",
+  "version": "1.18.0",
+  "file": "RSH-Command-Wheel-1.18.0.exe",
+  "sha256": "781f78786b55dd025d69716e34feb2a3111ecd83334280e7ae8f11e0e1de370b",
   "notes": [
-    "Grote knoppen met uitleg als je op een lege plek klikt",
-    "Iconen van de browsers in de keuzelijst bij een website",
-    "Versienummer in de titelbalk van Instellingen en het bewerkscherm",
-    "Opgelost: programma-iconen en de programmalijst konden stoppen met laden bij een Store-app"
+    "De app is er nu in het Nederlands, Engels en Urkers. Kiezen kan bij Instellingen, tabblad Algemeen",
+    "Had je de app al, dan blijft hij Nederlands tot je iets anders kiest"
   ]
 }
