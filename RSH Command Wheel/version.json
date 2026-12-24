@@ -1,11 +1,11 @@
 {
-  "version": "1.17.0",
-  "file": "RSH-Command-Wheel-1.17.0.exe",
-  "sha256": "d0a8941af570e5ca84281938ad59e491fe3c2beb2bd86bd0499c408d48f05d1f",
+  "version": "1.17.1",
+  "file": "RSH-Command-Wheel-1.17.1.exe",
+  "sha256": "b81d2496b113c15d90bc5d4876b7e37a5d05a60a8867941f69a19bf1e531c4ef",
   "notes": [
-    "Nieuwe knop Website: opent een website in de browser die je kiest, eventueel in een privévenster",
-    "Nieuwe knop Programma: start een geïnstalleerd programma, met parameters en eventueel als administrator",
-    "Invulvelden werken ook in het adres en in de parameters",
-    "Bij importeren zie je welke programma's een set kan starten"
+    "Grote knoppen met uitleg als je op een lege plek klikt",
+    "Iconen van de browsers in de keuzelijst bij een website",
+    "Versienummer in de titelbalk van Instellingen en het bewerkscherm",
+    "Opgelost: programma-iconen en de programmalijst konden stoppen met laden bij een Store-app"
   ]
 }

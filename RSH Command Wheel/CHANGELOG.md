@@ -4,6 +4,18 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.17.1 (24-12-2026)
+
+**Gewijzigd**
+
+- Klik je in het bewerkscherm op een lege plek, dan kies je met **grote knoppen** met uitleg wat je daar wilt neerzetten.
+- Bij een website staan in de lijst met browsers de **iconen** voor de namen.
+- Het **versienummer** staat in de titelbalk van Instellingen en van het bewerkscherm.
+
+**Opgelost**
+
+- Bij een Store-app kon de controle of die als administrator kan starten blijven hangen. Programma-iconen en de programmalijst laadden dan ook niet meer.
+
 ## 1.17 (23-12-2026)
 
 **Nieuw**
