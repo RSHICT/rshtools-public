@@ -1,10 +1,11 @@
 {
-  "version": "1.18.1",
-  "file": "RSH-Command-Wheel-1.18.1.exe",
-  "sha256": "487bd281085ddfbf29da0dd64d86d7be9c941881d893b96915aaa0457b9f813a",
+  "version": "1.18.2",
+  "file": "RSH-Command-Wheel-1.18.2.exe",
+  "sha256": "260d2e9cd7eefb15a901d0185df337c1bc7255456bb8d7efb9c24cf63246e72f",
   "notes": [
     "De app is er nu in het Nederlands, Engels en Urkers. Kiezen kan bij Instellingen, tabblad Algemeen",
     "Knoppen toevoegen: klik op een lege plek en kies wat er komt. Met Terug kies je alsnog iets anders",
+    "Instellingen opent iets hoger, zodat je niet hoeft te scrollen",
     "De app zoekt elke 24 uur naar updates in plaats van elke 4 uur"
   ]
 }

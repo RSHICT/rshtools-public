@@ -4,6 +4,12 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.18.2 (24-12-2026)
+
+**Gewijzigd**
+
+- Het venster **Instellingen** opent iets hoger, zodat je op geen enkel tabblad hoeft te scrollen. Op een klein scherm past het zich aan.
+
 ## 1.18.1 (24-12-2026)
 
 **Nieuw**
