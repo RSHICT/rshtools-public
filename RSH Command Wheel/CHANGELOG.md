@@ -4,6 +4,20 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.20 (28-12-2026)
+
+**Nieuw**
+
+- **Standaardteksten:** zet langere teksten in het wiel, zoals een antwoord aan een klant. Klik in het bewerkscherm op een lege plek en kies Standaardtekst. Je krijgt een groot tekstvak met vet, cursief, onderstrepen en lijsten. De opmaak gaat mee in programma's als Outlook, Word en Teams; elders komt er gewone tekst.
+- Een standaardtekst werkt met **invulvelden**: Beste {vraag:Naam} vraagt eerst om de naam. Webadressen zijn na het plakken meteen aan te klikken.
+- **Extra plek:** is het wiel of een map vol, dan verschijnt in het bewerkscherm een **+**. Daarmee voeg je een plek toe, tot het maximum van 16. Het aantal plekken geldt voor het hele wiel, dus ook voor je mappen, en wordt bewaard bij Opslaan.
+
+**Gewijzigd**
+
+- Kopieer je zelf iets terwijl het wiel aan het plakken is, dan blijft dat nu op je klembord staan.
+
+**Goed om te weten:** een standaardtekst krijgt nooit vanzelf Enter, ook niet als dat voor commands aanstaat. Zo wordt een tekst in een chat niet ongemerkt verstuurd. Oudere versies kennen deze knop niet en behandelen de tekst als een command, zonder opmaak en met Enter als dat daar aanstaat. Laat collega's dus eerst bijwerken voordat je een set met ze deelt.
+
 ## 1.19 (28-12-2026)
 
 **Nieuw**

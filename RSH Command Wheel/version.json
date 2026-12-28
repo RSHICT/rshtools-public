@@ -1,11 +1,11 @@
 {
-  "version": "1.19.0",
-  "file": "RSH-Command-Wheel-1.19.0.exe",
-  "sha256": "1552e8878946699b329cd823fe35f88586bf8b16fe695a113b5f6dfcd7c4a9a7",
+  "version": "1.20.0",
+  "file": "RSH-Command-Wheel-1.20.0.exe",
+  "sha256": "1d7a98120060f1eb951d3e3510ca1d6cdba25fa63ed0b757d8364919c79fbfd9",
   "notes": [
-    "Nieuw: RDP-knoppen. Maak met één klik verbinding met een server via Extern bureaublad",
-    "Nieuw: extra opties via een .rdp-bestand, zoals gebruikersnaam en delen van schijven. Staat standaard uit",
-    "Nieuw: RDP uit CSV maakt in één keer een map met een knop per server",
-    "Importeren toont met welke servers een set verbinding maakt. Deel je een set met RDP-knoppen? Laat je collega eerst bijwerken"
+    "Nieuw: standaardteksten. Zet langere teksten met opmaak in het wiel, zoals een antwoord aan een klant",
+    "Nieuw: is het wiel of een map vol, dan voeg je in het bewerkscherm met + een plek toe (hooguit 16)",
+    "Kopieer je zelf iets terwijl het wiel plakt, dan blijft dat op je klembord staan",
+    "Deel je een set met standaardteksten? Laat je collega eerst bijwerken"
   ]
 }
