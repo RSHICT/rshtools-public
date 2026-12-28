@@ -4,6 +4,21 @@ Alle wijzigingen in RSH Command Wheel, met de nieuwste versie bovenaan.
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.19 (28-12-2026)
+
+**Nieuw**
+
+- **RDP-knoppen:** maak met één klik verbinding met een server via Extern bureaublad. Klik in het bewerkscherm op een lege plek en kies RDP. Je kunt een poort opgeven, schermvullend of in een venster openen, een beheersessie starten (/admin, voorheen /console) en een RD Gateway instellen. Met {vraag:Server} vraagt de knop eerst om de server.
+- **Extra opties via een .rdp-bestand:** op het tabblad Extra (.rdp) stel je een gebruikersnaam in en het delen van klembord, schijven, printers en geluid, of je opent een bestaand .rdp-bestand. Dit staat standaard uit, want Windows toont dan bij elke verbinding een beveiligingswaarschuwing.
+- **RDP uit CSV:** maak in één keer een map met een knop per server, bijvoorbeeld uit een export van Get-ADComputer. Je ziet eerst wat er wordt toegevoegd. Je bestaande knoppen blijven staan en servers die al een knop hebben worden overgeslagen.
+
+**Gewijzigd**
+
+- Bij het **importeren** van een set zie je ook met welke servers de knoppen verbinding maken.
+- In het venster voor een update staat in het **blauw** dat het programma even sluit.
+
+**Goed om te weten:** een geëxporteerde set bevat de servernamen, gateways en gebruikersnamen van je RDP-knoppen, maar nooit wachtwoorden. Oudere versies kennen deze knoppen niet en typen de servernaam. Laat collega's dus eerst bijwerken voordat je een set met ze deelt.
+
 ## 1.18.2 (24-12-2026)
 
 **Gewijzigd**

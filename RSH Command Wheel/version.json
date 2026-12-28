@@ -1,11 +1,11 @@
 {
-  "version": "1.18.2",
-  "file": "RSH-Command-Wheel-1.18.2.exe",
-  "sha256": "260d2e9cd7eefb15a901d0185df337c1bc7255456bb8d7efb9c24cf63246e72f",
+  "version": "1.19.0",
+  "file": "RSH-Command-Wheel-1.19.0.exe",
+  "sha256": "1552e8878946699b329cd823fe35f88586bf8b16fe695a113b5f6dfcd7c4a9a7",
   "notes": [
-    "De app is er nu in het Nederlands, Engels en Urkers. Kiezen kan bij Instellingen, tabblad Algemeen",
-    "Knoppen toevoegen: klik op een lege plek en kies wat er komt. Met Terug kies je alsnog iets anders",
-    "Instellingen opent iets hoger, zodat je niet hoeft te scrollen",
-    "De app zoekt elke 24 uur naar updates in plaats van elke 4 uur"
+    "Nieuw: RDP-knoppen. Maak met één klik verbinding met een server via Extern bureaublad",
+    "Nieuw: extra opties via een .rdp-bestand, zoals gebruikersnaam en delen van schijven. Staat standaard uit",
+    "Nieuw: RDP uit CSV maakt in één keer een map met een knop per server",
+    "Importeren toont met welke servers een set verbinding maakt. Deel je een set met RDP-knoppen? Laat je collega eerst bijwerken"
   ]
 }
