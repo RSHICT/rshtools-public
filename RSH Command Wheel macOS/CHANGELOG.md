@@ -4,6 +4,33 @@ Alle wijzigingen in RSH Command Wheel voor macOS, met de nieuwste versie bovenaa
 
 **Nieuw** = nieuwe functie · **Gewijzigd** = werkt of heet anders · **Opgelost** = fout verholpen
 
+## 1.20.0 (28-12-2026)
+
+Deze versie bevat alles wat Windows in 1.18 tot en met 1.20 kreeg, met een eenvoudiger RDP-knop.
+
+**Nieuw**
+
+- **Standaardteksten:** zet langere teksten in het wiel, zoals een antwoord aan een klant. Je krijgt een groot tekstvak met vet, cursief, onderstrepen en lijsten. De opmaak gaat mee in programma's als Outlook, Word en Teams; elders komt er gewone tekst. Met {vraag:Naam} wordt er eerst om een waarde gevraagd.
+- **RDP-knoppen:** maak met één klik verbinding met een server via Windows App van Microsoft, gratis in de App Store. Je kunt een poort opgeven, schermvullend of in een venster openen en een beheersessie starten. Met {vraag:Server} vraagt de knop eerst om de server.
+- **Extra plek:** is het wiel of een map vol, dan verschijnt in het bewerkscherm een **+**. Daarmee voeg je een plek toe, tot het maximum van 16. Het aantal plekken geldt ook voor je mappen en wordt bewaard bij Opslaan.
+- **Taal kiezen:** de app is er nu in het Nederlands, het Engels en het Urkers. Je kiest de taal bij Instellingen, op het tabblad Algemeen. Had je de app al, dan blijft hij Nederlands tot je iets anders kiest.
+- **Terug:** heb je op een lege plek een soort knop gekozen en wil je toch iets anders, dan ga je met Terug weer naar de keuze.
+
+**Gewijzigd**
+
+- Iets toevoegen doe je in het bewerkscherm op één plek: **klik op een lege plek**, in de indeling of in het voorbeeld, en kies wat je er neerzet. De knoppen boven de indeling zijn weg.
+- Bij het **importeren** van een set zie je ook met welke servers de knoppen verbinding maken.
+- De app zoekt na het opstarten **elke 24 uur** naar updates, in plaats van elke 4 uur.
+- Bij een update staat in het **blauw** dat het programma even sluit.
+- Kopieer je zelf iets terwijl het wiel aan het plakken is, dan blijft dat op je klembord staan.
+
+**Anders dan in Windows**
+
+- **RD Gateway, Restricted Admin, Remote Credential Guard, Extra (.rdp) en RDP uit CSV** kunnen niet op de Mac. Staan die opties in een set van Windows, dan blijven ze bewaard en zie je bij de knop dat ze hier worden overgeslagen.
+- Beschermt een knop op Windows je aanmeldgegevens met Restricted Admin of Remote Credential Guard, dan vraagt hij op de Mac altijd eerst om bevestiging. Je gegevens gaan hier namelijk wel naar de server.
+
+**Goed om te weten:** een standaardtekst krijgt nooit vanzelf Enter. Oudere versies kennen standaardteksten en RDP-knoppen niet en typen de tekst of de servernaam. Laat collega's dus eerst bijwerken voordat je een set met ze deelt.
+
 ## 1.17.1 (24-12-2026)
 
 **Nieuw**

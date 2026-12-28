@@ -1,13 +1,13 @@
 {
-  "version": "1.17.1",
-  "file": "RSH-Command-Wheel-macOS-1.17.1.zip",
-  "sha256": "0631541ff78b845af4fdfb21b999b2975823115a977ae6eae499947554affab4",
+  "version": "1.20.0",
+  "file": "RSH-Command-Wheel-macOS-1.20.0.zip",
+  "sha256": "2a63c1451d079042dfdbca7be8d8cd1acf505080ceebd9868226e30d527d668a",
   "notes": [
-    "Een knop kan een website openen, in een browser naar keuze en eventueel in een privévenster.",
-    "Een knop kan een programma starten, met een bestand, adres of opties erbij.",
-    "Invulvelden werken ook in het adres en in de parameters.",
-    "Een lege plek vul je met grote knoppen met uitleg.",
-    "Het versienummer staat in de titelbalk van Instellingen en het bewerkscherm.",
-    "Bij importeren zie je welke programma's een set kan starten."
+    "Standaardteksten: langere teksten met opmaak in het wiel, ook met invulvelden.",
+    "RDP-knoppen: verbind met een server via Windows App van Microsoft (gratis in de App Store).",
+    "Is het wiel vol, dan voeg je in het bewerkscherm met + een plek toe.",
+    "Kies je taal: Nederlands, Engels of Urkers.",
+    "Klik op een lege plek om iets toe te voegen; met Terug kies je iets anders.",
+    "Sets met standaardteksten of RDP-knoppen werken niet goed in oudere versies: laat collega's eerst bijwerken."
   ]
 }
